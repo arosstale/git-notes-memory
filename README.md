@@ -258,6 +258,27 @@ See `.env.example` for the complete list of configuration options.
 - [Developer Guide](docs/DEVELOPER_GUIDE.md) - API reference for library users
 - [Changelog](CHANGELOG.md) - Version history
 
+## Development with Pi + Git-AI
+
+This repo supports **Pi** (multi-model AI agent) with automatic **git-ai** tracking:
+
+```bash
+# Fast development with Pi (YOLO mode)
+pi -p "Add error handling to capture service"
+
+# View AI authorship
+git blame src/git_notes_memory/capture.py
+git-ai stats
+git-ai diff HEAD~1
+```
+
+**Why this combination**:
+- **Pi**: 372+ models across 9 providers, fast file operations (YOLO mode)
+- **git-ai**: Rust-based Git extension tracking which AI wrote each line
+- **git-notes-memory**: Git-native memory captures insights automatically
+
+Read `.claude/pi-dev.md` for detailed development workflow.
+
 ## License
 
 MIT
